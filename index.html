@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121c18">
+  <meta name="description" content="MiseMate is a pantry-aware cooking agent that searches recipes, learns your taste, and helps waste less food.">
+  <title>MiseMate — Cook with what you have</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="MiseMate home"><span class="brand-mark">m.</span><span>MISEMATE</span></a>
+      <nav class="topnav"><a href="#how">How it works</a><a href="#memory">Kitchen memory</a><a href="https://github.com/Nothing0g/Testing_1" target="_blank" rel="noreferrer">Source ↗</a></nav>
+      <button class="engine-status" id="engine-status" title="Click to load the semantic model"><span class="status-dot"></span><span id="engine-label">Keyword engine ready · enable semantic search</span></button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span>A SMALLER, SMARTER WAY TO COOK</div>
+          <h1>Good food.<br><em>Less guesswork.</em></h1>
+          <p class="hero-lede">A kitchen agent that knows what you have, learns what you like, and finds something worth making tonight.</p>
+          <a class="hero-link" href="#workspace">Find tonight's dinner <span>↓</span></a>
+          <div class="hero-meta"><div><strong>18</strong><span>curated recipes</span></div><div><strong>Local</strong><span>preference memory</span></div><div><strong>Hybrid</strong><span>search + ranking</span></div></div>
+        </div>
+        <div class="hero-art">
+          <div class="art-topline"><span>THE DAILY SPECIAL</span><span>NO. 018</span></div>
+          <div class="plate-wrap"><div class="plate"><div class="meal"><i></i><i></i><i></i><b></b><span></span></div></div></div>
+          <div class="art-caption"><div><span class="tiny-label">TONIGHT'S POSSIBILITY</span><strong>Chickpea coconut curry</strong></div><span class="art-time">25 MIN</span></div>
+          <div class="art-stamp">MAKE<br>IT<br>COUNT</div>
+          <div class="art-bottom"><span>USE WHAT'S ALREADY HERE</span><span>✳</span></div>
+        </div>
+      </section>
+
+      <section id="workspace" class="workspace">
+        <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>YOUR KITCHEN, RIGHT NOW</div><h2>What are we making?</h2></div><p>Tell MiseMate what you're craving. Your pantry and saved preferences shape the shortlist.</p></div>
+        <div class="workspace-grid">
+          <section class="input-panel panel">
+            <div class="panel-heading"><span class="step-number">01</span><div><h3>Set the scene</h3><p>Start with a craving, a constraint, or an ingredient.</p></div></div>
+            <label class="field-label" for="prompt">WHAT SOUNDS GOOD?</label>
+            <textarea id="prompt" rows="3" placeholder="Something spicy and filling with chickpeas. Ideally under 30 minutes..."></textarea>
+            <div class="prompt-chips"><button class="prompt-chip" data-prompt="A quick, comforting dinner with lots of vegetables">Comforting + quick</button><button class="prompt-chip" data-prompt="High-protein vegetarian meal, no dairy">High-protein veggie</button><button class="prompt-chip" data-prompt="Use up ingredients before they go to waste">Use up leftovers</button></div>
+            <div class="field-divider"></div>
+            <div class="panel-heading compact"><span class="step-number">02</span><div><h3>What's in the kitchen?</h3><p>Separate ingredients with commas.</p></div></div>
+            <label class="field-label" for="pantry">YOUR PANTRY</label>
+            <input id="pantry" type="text" value="chickpeas, spinach, onion, rice, coconut milk, tomatoes" placeholder="e.g. eggs, spinach, rice">
+            <div class="field-row">
+              <div class="field-group"><label class="field-label" for="diet">EATING STYLE</label><select id="diet"><option value="any">Anything</option><option value="vegetarian">Vegetarian</option><option value="vegan">Vegan</option><option value="high-protein">High protein</option><option value="gluten-free">Gluten-free</option></select></div>
+              <div class="field-group"><label class="field-label" for="time">TIME AVAILABLE <b id="time-value">35 min</b></label><input id="time" type="range" min="10" max="60" step="5" value="35"></div>
+            </div>
+            <button id="search-button" class="primary-button"><span>Find my next meal</span><span class="button-arrow">↗</span></button>
+            <p class="privacy-note"><span>✳</span>Your pantry and preferences stay in this browser in the live demo.</p>
+          </section>
+          <section class="results-panel">
+            <div class="results-top"><div><div class="eyebrow"><span class="eyebrow-line"></span>THE SHORTLIST</div><h3 id="results-title">A little inspiration</h3></div><span class="result-count" id="result-count">WAITING FOR INPUT</span></div>
+            <div id="agent-message" class="agent-message"><span class="agent-icon">m.</span><p>Give me a craving or a few ingredients. I'll search the recipe shelf, check your kitchen memory, and rank the best options.</p></div>
+            <div id="results" class="results-list"><div class="empty-state"><div class="empty-plate">✳</div><strong>Your next favourite is in here.</strong><span>Start with a craving or choose one of the prompts.</span></div></div>
+            <div class="tool-trace"><div class="trace-head"><span>AGENT ACTIVITY</span><span id="trace-state">IDLE</span></div><div id="trace-list" class="trace-list"><span class="trace-idle">Tool calls will appear here as MiseMate works.</span></div></div>
+          </section>
+        </div>
+      </section>
+
+      <section id="memory" class="memory-section">
+        <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>CONTEXT THAT STICKS</div><h2>Your kitchen memory.</h2></div><p>MiseMate gets more useful as it learns your dislikes, your go-to ingredients, and what you've already cooked.</p></div>
+        <div class="memory-grid">
+          <div class="memory-card panel"><div class="memory-card-head"><span class="memory-icon">♡</span><span class="tiny-label">TASTE PROFILE</span></div><label class="field-label" for="avoid">INGREDIENTS TO AVOID</label><input id="avoid" type="text" placeholder="e.g. coriander, mushrooms"><label class="field-label" for="prefer">FLAVOURS YOU LIKE</label><input id="prefer" type="text" placeholder="e.g. spicy, citrus, smoky"><button id="save-memory" class="secondary-button">Save kitchen memory <span>↗</span></button></div>
+          <div class="memory-card memory-stats panel"><div class="memory-card-head"><span class="memory-icon">↗</span><span class="tiny-label">YOUR COOKING TRAIL</span></div><div class="stat-row"><strong id="cooked-count">0</strong><span>recipes cooked</span></div><div class="stat-row"><strong id="saved-count">0</strong><span>recipes saved</span></div><div class="stat-row"><strong id="memory-count">0</strong><span>preferences remembered</span></div><button id="reset-memory" class="text-button">Reset browser memory</button></div>
+          <div class="memory-card how-card panel" id="how"><div class="memory-card-head"><span class="memory-icon">⌘</span><span class="tiny-label">UNDER THE HOOD</span></div><ul><li><b>Retrieve</b> — hybrid semantic and keyword search over recipe descriptions.</li><li><b>Remember</b> — pantry, dislikes, favourites and cooking history.</li><li><b>Rank</b> — relevance, pantry overlap, time and taste constraints.</li><li><b>Act</b> — inspect a recipe, log a cook, or build a shopping list.</li></ul></div>
+        </div>
+      </section>
+
+      <section class="architecture-strip"><div><span class="tiny-label">DESIGNED AS A REAL SOFTWARE PROJECT</span><h2>Useful on the surface.<br><em>Inspectable underneath.</em></h2></div><div class="architecture-points"><span>Browser MiniLM embeddings + keyword fallback</span><span>FastAPI + SQLite reference backend</span><span>LLM function-calling agent (local mode)</span><span>Retrieval and ranking evaluation</span></div><a href="https://github.com/Nothing0g/Testing_1" target="_blank" rel="noreferrer" class="outline-link">Explore the source <span>↗</span></a></section>
+    </main>
+    <footer class="footer"><a class="brand" href="#top"><span class="brand-mark">m.</span><span>MISEMATE</span></a><span>BUILT TO MAKE EVERY INGREDIENT COUNT.</span><a href="#top">BACK TO TOP ↑</a></footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -233,7 +233,7 @@ async function runAgent() {
     ui.title.textContent="Kitchen memory updated";
     ui.count.textContent="1 MEMORY ACTION";
     ui.message.querySelector("p").textContent=memoryAction;
-    ui.results.innerHTML='<div class="empty-state"><div class="empty-plate">♡</div><strong>I'll remember that.</strong><span>Run a search to see the new preference in action.</span></div>';
+    ui.results.innerHTML='<div class="empty-state"><div class="empty-plate">♡</div><strong>I&#39;ll remember that.</strong><span>Run a search to see the new preference in action.</span></div>';
     setTrace(["read_kitchen_memory","remember_preference","persist_local_memory"]);
     ui.search.disabled=false;
     ui.search.querySelector("span").textContent="Find my next meal";

@@ -42,7 +42,7 @@ def db_session():
 
 
 def init_db() -> None:
-    with db_session() as db
+    with db_session() as db:
         db.executescript(
             """
             CREATE TABLE IF NOT EXISTS profiles (
@@ -163,7 +163,7 @@ def embedding_status() -> dict[str, Any]:
 
 def get_profile(user_id: str = DEFAULT_USER) -> dict[str, Any]:
     init_db()
-    with db_session() as db
+    with db_session() as db:
         row = db.execute("SELECT * FROM profiles WHERE user_id = ?", (user_id,)).fetchone()
         if row is None:
             return {
@@ -199,7 +199,7 @@ def update_profile(user_id: str = DEFAULT_USER, **changes: Any) -> dict[str, Any
         elif key == "max_minutes":
             current[key] = max(5, min(180, int(value)))
 
-    with db_session() as db
+    with db_session() as db:
         db.execute(
             """
             INSERT INTO profiles(user_id, pantry_json, avoid_json, prefer_json, diet, max_minutes, updated_at)
@@ -231,7 +231,7 @@ def record_event(user_id: str, recipe_id: str, action: str) -> dict[str, Any]:
     if get_recipe(recipe_id) is None:
         raise ValueError("Unknown recipe_id.")
     init_db()
-    with db_session() as db
+    with db_session() as db:
         db.execute(
             "INSERT INTO events(user_id, recipe_id, action, created_at) VALUES(?, ?, ?, ?)",
             (user_id, recipe_id, action, datetime.now(timezone.utc).isoformat()),
@@ -246,7 +246,7 @@ def record_event(user_id: str, recipe_id: str, action: str) -> dict[str, Any]:
 
 def get_stats(user_id: str = DEFAULT_USER) -> dict[str, Any]:
     init_db()
-    with db_session() as db
+    with db_session() as db:
         rows = db.execute(
             "SELECT action, COUNT(*) AS count FROM events WHERE user_id = ? GROUP BY action",
             (user_id,),

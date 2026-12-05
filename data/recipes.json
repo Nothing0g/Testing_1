@@ -1,0 +1,617 @@
+[
+  {
+    "id": "coconut-chickpea-curry",
+    "title": "Coconut Chickpea Curry",
+    "emoji": "🥘",
+    "summary": "Creamy tomato and coconut curry with chickpeas, spinach, ginger and warm spices.",
+    "description": "Creamy tomato and coconut curry with chickpeas, spinach, ginger and warm spices.",
+    "category": "one-pot",
+    "minutes": 25,
+    "protein": 18,
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "gluten-free"
+    ],
+    "flavours": [
+      "spicy",
+      "creamy",
+      "warming"
+    ],
+    "ingredients": [
+      "chickpeas",
+      "spinach",
+      "onion",
+      "coconut milk",
+      "tomatoes",
+      "garlic",
+      "ginger",
+      "curry powder",
+      "rice"
+    ],
+    "steps": [
+      "Soften onion, garlic and ginger with curry powder.",
+      "Add tomatoes and chickpeas; simmer for 8 minutes.",
+      "Pour in coconut milk and fold through spinach.",
+      "Serve over rice with lime if available."
+    ]
+  },
+  {
+    "id": "lemon-lentil-soup",
+    "title": "Lemon Lentil Soup",
+    "emoji": "🍲",
+    "summary": "Red lentils simmered with carrots, onion, cumin and lemon. A vegan soup that works for batch cooking.",
+    "description": "Red lentils simmered with carrots, onion, cumin and lemon. A vegan soup that works for batch cooking.",
+    "category": "soup",
+    "minutes": 30,
+    "protein": 19,
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "high-protein"
+    ],
+    "flavours": [
+      "citrus",
+      "warming",
+      "earthy"
+    ],
+    "ingredients": [
+      "red lentils",
+      "carrot",
+      "onion",
+      "garlic",
+      "lemon",
+      "cumin",
+      "vegetable stock"
+    ],
+    "steps": [
+      "Cook onion, carrot and garlic until soft.",
+      "Stir in lentils, cumin and vegetable stock.",
+      "Simmer until lentils break down, about 20 minutes.",
+      "Finish with lemon juice and black pepper."
+    ]
+  },
+  {
+    "id": "sesame-tofu-bowl",
+    "title": "Sesame Tofu Crunch Bowl",
+    "emoji": "🥗",
+    "summary": "A high-protein bowl with pan-crisped tofu, rice, crunchy cucumber and savoury sesame soy dressing.",
+    "description": "A high-protein bowl with pan-crisped tofu, rice, crunchy cucumber and savoury sesame soy dressing.",
+    "category": "bowls",
+    "minutes": 25,
+    "protein": 27,
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "high-protein"
+    ],
+    "flavours": [
+      "savory",
+      "crunchy",
+      "sesame"
+    ],
+    "ingredients": [
+      "tofu",
+      "rice",
+      "cucumber",
+      "soy sauce",
+      "sesame oil",
+      "spring onion",
+      "sesame seeds"
+    ],
+    "steps": [
+      "Press and cube tofu, then pan-sear until golden.",
+      "Whisk soy sauce, sesame oil and a little water.",
+      "Build bowls with rice, cucumber and tofu.",
+      "Finish with dressing, spring onion and sesame."
+    ]
+  },
+  {
+    "id": "tomato-egg-rice",
+    "title": "Jammy Tomato Egg Rice",
+    "emoji": "🍳",
+    "summary": "Eggs gently cooked in a spiced tomato and onion base, served over rice. Cheap, quick and deeply savoury.",
+    "description": "Eggs gently cooked in a spiced tomato and onion base, served over rice. Cheap, quick and deeply savoury.",
+    "category": "skillet",
+    "minutes": 18,
+    "protein": 17,
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "high-protein"
+    ],
+    "flavours": [
+      "savory",
+      "spicy",
+      "comforting"
+    ],
+    "ingredients": [
+      "eggs",
+      "tomatoes",
+      "onion",
+      "garlic",
+      "rice",
+      "paprika",
+      "chilli"
+    ],
+    "steps": [
+      "Cook onion and garlic with paprika and chilli.",
+      "Add chopped tomatoes and simmer until saucy.",
+      "Make wells and crack in eggs; cover until set.",
+      "Serve with warm rice."
+    ]
+  },
+  {
+    "id": "peanut-noodle-salad",
+    "title": "Cold Peanut Noodle Salad",
+    "emoji": "🍜",
+    "summary": "A chilled noodle bowl with peanut butter, lime, soy, cucumber and carrots. Ideal for hot days.",
+    "description": "A chilled noodle bowl with peanut butter, lime, soy, cucumber and carrots. Ideal for hot days.",
+    "category": "noodles",
+    "minutes": 20,
+    "protein": 16,
+    "diets": [
+      "vegetarian"
+    ],
+    "flavours": [
+      "nutty",
+      "citrus",
+      "fresh"
+    ],
+    "ingredients": [
+      "noodles",
+      "peanut butter",
+      "lime",
+      "soy sauce",
+      "cucumber",
+      "carrot",
+      "chilli flakes"
+    ],
+    "steps": [
+      "Cook noodles and rinse under cold water.",
+      "Whisk peanut butter, lime, soy and warm water.",
+      "Slice cucumber and carrot into thin strips.",
+      "Toss everything with dressing and chilli."
+    ]
+  },
+  {
+    "id": "black-bean-tacos",
+    "title": "Smoky Black Bean Tacos",
+    "emoji": "🌮",
+    "summary": "Black beans with cumin and smoked paprika, topped with cabbage, salsa and lime in warm tortillas.",
+    "description": "Black beans with cumin and smoked paprika, topped with cabbage, salsa and lime in warm tortillas.",
+    "category": "wraps",
+    "minutes": 20,
+    "protein": 18,
+    "diets": [
+      "vegetarian",
+      "vegan"
+    ],
+    "flavours": [
+      "smoky",
+      "spicy",
+      "fresh"
+    ],
+    "ingredients": [
+      "black beans",
+      "tortillas",
+      "cabbage",
+      "tomatoes",
+      "lime",
+      "cumin",
+      "smoked paprika"
+    ],
+    "steps": [
+      "Warm beans with cumin, paprika and a splash of water.",
+      "Lightly mash half the beans for texture.",
+      "Fill warm tortillas with beans and cabbage.",
+      "Top with tomato salsa and lime."
+    ]
+  },
+  {
+    "id": "mushroom-orzo",
+    "title": "Garlic Mushroom Orzo",
+    "emoji": "🍄",
+    "summary": "Orzo cooked like risotto with mushrooms, garlic, vegetable stock and parmesan. Earthy and creamy.",
+    "description": "Orzo cooked like risotto with mushrooms, garlic, vegetable stock and parmesan. Earthy and creamy.",
+    "category": "one-pot",
+    "minutes": 28,
+    "protein": 14,
+    "diets": [
+      "vegetarian"
+    ],
+    "flavours": [
+      "earthy",
+      "creamy",
+      "garlicky"
+    ],
+    "ingredients": [
+      "orzo",
+      "mushrooms",
+      "garlic",
+      "vegetable stock",
+      "parmesan",
+      "spinach",
+      "olive oil"
+    ],
+    "steps": [
+      "Brown sliced mushrooms in olive oil.",
+      "Add garlic and orzo; stir for a minute.",
+      "Add stock gradually until orzo is tender.",
+      "Fold in spinach and parmesan."
+    ]
+  },
+  {
+    "id": "green-goddess-wrap",
+    "title": "Green Goddess Chickpea Wrap",
+    "emoji": "🌯",
+    "summary": "Mashed chickpeas with yogurt, lemon, herbs and crisp greens tucked into a wrap.",
+    "description": "Mashed chickpeas with yogurt, lemon, herbs and crisp greens tucked into a wrap.",
+    "category": "wraps",
+    "minutes": 12,
+    "protein": 16,
+    "diets": [
+      "vegetarian"
+    ],
+    "flavours": [
+      "fresh",
+      "herby",
+      "citrus"
+    ],
+    "ingredients": [
+      "chickpeas",
+      "yogurt",
+      "lemon",
+      "cucumber",
+      "lettuce",
+      "parsley",
+      "tortillas"
+    ],
+    "steps": [
+      "Mash chickpeas with yogurt, lemon and parsley.",
+      "Fold in chopped cucumber and seasoning.",
+      "Fill tortillas with lettuce and chickpea mix.",
+      "Roll tightly and slice in half."
+    ]
+  },
+  {
+    "id": "sweet-potato-dal",
+    "title": "Sweet Potato Coconut Dal",
+    "emoji": "🍛",
+    "summary": "A vegan dal with red lentils, sweet potato, coconut milk and turmeric. Excellent for batch cooking.",
+    "description": "A vegan dal with red lentils, sweet potato, coconut milk and turmeric. Excellent for batch cooking.",
+    "category": "one-pot",
+    "minutes": 35,
+    "protein": 20,
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "high-protein"
+    ],
+    "flavours": [
+      "warming",
+      "creamy",
+      "mild-spicy"
+    ],
+    "ingredients": [
+      "red lentils",
+      "sweet potato",
+      "coconut milk",
+      "onion",
+      "turmeric",
+      "cumin",
+      "spinach"
+    ],
+    "steps": [
+      "Cook onion with turmeric and cumin.",
+      "Add cubed sweet potato, lentils and water.",
+      "Simmer until lentils soften and potato cooks.",
+      "Stir in coconut milk and spinach."
+    ]
+  },
+  {
+    "id": "greek-chickpea-salad",
+    "title": "Greek Chickpea Salad",
+    "emoji": "🥙",
+    "summary": "Chickpeas with cucumber, tomatoes, olives, feta and lemon oregano dressing. Fresh and meal-prep friendly.",
+    "description": "Chickpeas with cucumber, tomatoes, olives, feta and lemon oregano dressing. Fresh and meal-prep friendly.",
+    "category": "salads",
+    "minutes": 12,
+    "protein": 15,
+    "diets": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "flavours": [
+      "fresh",
+      "citrus",
+      "salty"
+    ],
+    "ingredients": [
+      "chickpeas",
+      "cucumber",
+      "tomatoes",
+      "olives",
+      "feta",
+      "lemon",
+      "oregano"
+    ],
+    "steps": [
+      "Rinse and drain chickpeas.",
+      "Chop cucumber and tomatoes; halve olives.",
+      "Whisk lemon, olive oil and oregano.",
+      "Toss everything and crumble feta over the top."
+    ]
+  },
+  {
+    "id": "chicken-rice-skillet",
+    "title": "One-Pan Chicken Rice",
+    "emoji": "🍗",
+    "summary": "Chicken pieces browned with onion, garlic, paprika and rice, then simmered together in stock.",
+    "description": "Chicken pieces browned with onion, garlic, paprika and rice, then simmered together in stock.",
+    "category": "skillet",
+    "minutes": 32,
+    "protein": 34,
+    "diets": [
+      "gluten-free",
+      "high-protein"
+    ],
+    "flavours": [
+      "savory",
+      "smoky",
+      "comforting"
+    ],
+    "ingredients": [
+      "chicken",
+      "rice",
+      "onion",
+      "garlic",
+      "chicken stock",
+      "paprika",
+      "peas"
+    ],
+    "steps": [
+      "Season and brown chicken pieces.",
+      "Add onion, garlic, paprika and rice.",
+      "Pour in stock, cover and simmer until rice is tender.",
+      "Fold in peas and rest for five minutes."
+    ]
+  },
+  {
+    "id": "avocado-white-bean-toast",
+    "title": "White Bean Avocado Toast",
+    "emoji": "🥑",
+    "summary": "A quick protein-rich toast with mashed white beans, avocado, lemon and chilli flakes.",
+    "description": "A quick protein-rich toast with mashed white beans, avocado, lemon and chilli flakes.",
+    "category": "breakfast",
+    "minutes": 10,
+    "protein": 14,
+    "diets": [
+      "vegetarian",
+      "vegan"
+    ],
+    "flavours": [
+      "fresh",
+      "creamy",
+      "citrus"
+    ],
+    "ingredients": [
+      "white beans",
+      "avocado",
+      "bread",
+      "lemon",
+      "chilli flakes",
+      "olive oil"
+    ],
+    "steps": [
+      "Toast thick slices of bread.",
+      "Mash white beans with lemon and olive oil.",
+      "Spread beans, then add sliced avocado.",
+      "Finish with chilli flakes and salt."
+    ]
+  },
+  {
+    "id": "pesto-pea-pasta",
+    "title": "Pesto Pea Pasta",
+    "emoji": "🍝",
+    "summary": "Pasta tossed with pesto, peas, lemon and parmesan. An easy vegetarian dinner.",
+    "description": "Pasta tossed with pesto, peas, lemon and parmesan. An easy vegetarian dinner.",
+    "category": "pasta",
+    "minutes": 15,
+    "protein": 19,
+    "diets": [
+      "vegetarian"
+    ],
+    "flavours": [
+      "herby",
+      "citrus",
+      "creamy"
+    ],
+    "ingredients": [
+      "pasta",
+      "pesto",
+      "peas",
+      "parmesan",
+      "lemon",
+      "garlic"
+    ],
+    "steps": [
+      "Boil pasta and add peas for the final two minutes.",
+      "Reserve pasta water and drain.",
+      "Toss pasta with pesto, lemon and pasta water.",
+      "Finish with parmesan and black pepper."
+    ]
+  },
+  {
+    "id": "harissa-cauliflower-bowl",
+    "title": "Harissa Cauliflower Bowl",
+    "emoji": "🥦",
+    "summary": "Cauliflower roasted with harissa and chickpeas, served with couscous and lemon yogurt sauce.",
+    "description": "Cauliflower roasted with harissa and chickpeas, served with couscous and lemon yogurt sauce.",
+    "category": "bowls",
+    "minutes": 30,
+    "protein": 17,
+    "diets": [
+      "vegetarian"
+    ],
+    "flavours": [
+      "spicy",
+      "smoky",
+      "citrus"
+    ],
+    "ingredients": [
+      "cauliflower",
+      "chickpeas",
+      "harissa",
+      "couscous",
+      "yogurt",
+      "lemon",
+      "parsley"
+    ],
+    "steps": [
+      "Toss cauliflower and chickpeas with harissa and oil.",
+      "Roast until browned and tender.",
+      "Prepare couscous with hot stock.",
+      "Serve with lemon yogurt and parsley."
+    ]
+  },
+  {
+    "id": "tuna-white-bean-salad",
+    "title": "Tuna & White Bean Salad",
+    "emoji": "🐟",
+    "summary": "Tuna and white beans with celery, red onion, lemon, parsley and olive oil. A high-protein lunch.",
+    "description": "Tuna and white beans with celery, red onion, lemon, parsley and olive oil. A high-protein lunch.",
+    "category": "salads",
+    "minutes": 10,
+    "protein": 32,
+    "diets": [
+      "gluten-free",
+      "high-protein"
+    ],
+    "flavours": [
+      "fresh",
+      "citrus",
+      "savory"
+    ],
+    "ingredients": [
+      "tuna",
+      "white beans",
+      "celery",
+      "red onion",
+      "lemon",
+      "parsley",
+      "olive oil"
+    ],
+    "steps": [
+      "Drain tuna and beans.",
+      "Finely chop celery, onion and parsley.",
+      "Whisk lemon juice with olive oil.",
+      "Fold together and season generously."
+    ]
+  },
+  {
+    "id": "spinach-feta-frittata",
+    "title": "Spinach Feta Frittata",
+    "emoji": "🍳",
+    "summary": "Eggs baked with spinach, feta and onion. A flexible fridge-cleanout breakfast or dinner.",
+    "description": "Eggs baked with spinach, feta and onion. A flexible fridge-cleanout breakfast or dinner.",
+    "category": "breakfast",
+    "minutes": 22,
+    "protein": 24,
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "high-protein"
+    ],
+    "flavours": [
+      "savory",
+      "herby",
+      "salty"
+    ],
+    "ingredients": [
+      "eggs",
+      "spinach",
+      "feta",
+      "onion",
+      "milk",
+      "black pepper"
+    ],
+    "steps": [
+      "Soften onion in an oven-safe pan.",
+      "Add spinach until wilted.",
+      "Pour in beaten eggs and crumble feta over.",
+      "Cook gently until set."
+    ]
+  },
+  {
+    "id": "ginger-sesame-fried-rice",
+    "title": "Ginger Sesame Fried Rice",
+    "emoji": "🍚",
+    "summary": "Cold rice stir-fried with ginger, garlic, vegetables, soy and sesame oil. Great for leftovers.",
+    "description": "Cold rice stir-fried with ginger, garlic, vegetables, soy and sesame oil. Great for leftovers.",
+    "category": "rice",
+    "minutes": 14,
+    "protein": 13,
+    "diets": [
+      "vegetarian",
+      "vegan"
+    ],
+    "flavours": [
+      "savory",
+      "gingery",
+      "sesame"
+    ],
+    "ingredients": [
+      "rice",
+      "ginger",
+      "garlic",
+      "carrot",
+      "peas",
+      "soy sauce",
+      "sesame oil"
+    ],
+    "steps": [
+      "Break up cold rice with a fork.",
+      "Stir-fry ginger, garlic and vegetables.",
+      "Add rice and cook until hot and lightly crisp.",
+      "Season with soy and sesame oil."
+    ]
+  },
+  {
+    "id": "rajma-rice-bowl",
+    "title": "Rajma Rice Bowl",
+    "emoji": "🫘",
+    "summary": "Kidney beans simmered with onion, tomato, ginger, garlic and garam masala, served with rice.",
+    "description": "Kidney beans simmered with onion, tomato, ginger, garlic and garam masala, served with rice.",
+    "category": "one-pot",
+    "minutes": 30,
+    "protein": 19,
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "gluten-free"
+    ],
+    "flavours": [
+      "warming",
+      "spicy",
+      "comforting"
+    ],
+    "ingredients": [
+      "kidney beans",
+      "onion",
+      "tomatoes",
+      "ginger",
+      "garlic",
+      "garam masala",
+      "rice"
+    ],
+    "steps": [
+      "Cook onion, ginger and garlic until golden.",
+      "Add tomatoes and garam masala; cook down.",
+      "Add kidney beans and a splash of water; simmer.",
+      "Mash a few beans to thicken and serve with rice."
+    ]
+  }
+]
